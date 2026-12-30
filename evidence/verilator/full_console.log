@@ -1,0 +1,44 @@
+HW3: 18 logical sources / 16 physical IRQs; 100MHz, 9600 baud, native UART
+CHECK: batch=1 total_events=1
+CHECK: batch=2 total_events=2
+CHECK: batch=3 total_events=3
+CHECK: batch=4 total_events=4
+CHECK: batch=5 total_events=5
+CHECK: batch=6 total_events=6
+CHECK: batch=7 total_events=7
+CHECK: batch=8 total_events=8
+CHECK: batch=9 total_events=9
+CHECK: batch=10 total_events=10
+CHECK: batch=11 total_events=11
+CHECK: batch=12 total_events=12
+CHECK: batch=13 total_events=13
+CHECK: batch=14 total_events=14
+CHECK: batch=15 total_events=15
+CHECK: batch=16 total_events=16
+CHECK: batch=17 total_events=17
+CHECK: batch=18 total_events=18
+CHECK: batch=19 total_events=36
+CHECK: batch=20 total_events=39
+CHECK: batch=21 total_events=42
+CHECK: batch=22 total_events=43
+CHECK: batch=23 total_events=55
+CHECK: batch=24 total_events=59
+CHECK: batch=25 total_events=68
+CHECK: batch=26 total_events=75
+CHECK: batch=27 total_events=82
+CHECK: batch=28 total_events=93
+CHECK: batch=29 total_events=102
+CHECK: batch=30 total_events=112
+CHECK: batch=31 total_events=125
+CHECK: batch=32 total_events=133
+CHECK: batch=33 total_events=139
+CHECK: batch=34 total_events=149
+CHECK: batch=35 total_events=156
+CHECK: batch=36 total_events=165
+CHECK: batch=37 total_events=197
+PASS: HW3_INTERRUPTS_FULL
+Events=197, batches=37, UART bytes=197, max ISR body=159 cycles, late critical ack=226 cycles
+- /private/tmp/hw3_run/RTL_files/sim_1/tb_hw3_interrupts.sv:207: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 207ms; walltime 13.054 s; speed 15.846 ms/s
+- Verilator: cpu 13.053 s on 1 threads; allocated 2 MB

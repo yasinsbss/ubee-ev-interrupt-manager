@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-24",
+  "validation_platform": "Verilator RTL simulation on macOS; full test additionally verified with user-provided Windows/Vivado output",
+  "windows_vivado": "PASS full test; 197 events, 37 batches, 197 UART bytes; CSV matches Verilator in all fields",
+  "mcu_rtl_files_unchanged": 29,
+  "smoke": "PASS",
+  "full": "PASS",
+  "frontend": "PASS",
+  "queue_overload_detection": "PASS",
+  "full_events": 197,
+  "full_batches": 37,
+  "uart_bytes_decoded": 197,
+  "frontend_vectors": 262144,
+  "fault_test_events": 600,
+  "late_critical_ack_cycles": 226,
+  "max_isr_body_cycles_full": 159,
+  "clock_hz": 100000000,
+  "uart_baud_divisor": 10417,
+  "windows_additional_frontend_and_faults": "Not provided; these additional tests were validated locally in Verilator",
+  "windows_full_screenshot": "evidence/windows_full_pass.png; original PNG preserved and embedded in three-page report"
+}

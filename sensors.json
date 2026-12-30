@@ -1,0 +1,20 @@
+[
+  {"id":1,"code":"A","sensor":"Fren hidrolik basıncı kaybı","priority":7,"class":"Hayati","action":"Kontrollü duruş isteği"},
+  {"id":2,"code":"B","sensor":"Batarya termal kaçak alarmı","priority":7,"class":"Hayati","action":"Duruş ve batarya izolasyonu"},
+  {"id":3,"code":"C","sensor":"Çarpışma algılayıcısı","priority":7,"class":"Hayati","action":"Tork engelleme / duruş"},
+  {"id":4,"code":"D","sensor":"Direksiyon yardım sistemi arızası","priority":6,"class":"Hayati","action":"Kontrollü duruş isteği"},
+  {"id":5,"code":"E","sensor":"Yüksek gerilim izolasyon kaçağı","priority":6,"class":"Hayati","action":"Duruş ve batarya izolasyonu"},
+  {"id":6,"code":"F","sensor":"Motor aşırı devir alarmı","priority":6,"class":"Hayati","action":"Tork engelleme / duruş"},
+  {"id":7,"code":"G","sensor":"Gaz pedalı çift kanal uyuşmazlığı","priority":5,"class":"Hayati","action":"Tork engelleme / duruş"},
+  {"id":8,"code":"H","sensor":"Ani lastik basıncı kaybı","priority":5,"class":"Hayati","action":"Kontrollü duruş isteği"},
+  {"id":9,"code":"I","sensor":"Hareket sırasında açık kapı","priority":4,"class":"Yaralanma riski","action":"Uyarı kaydı"},
+  {"id":10,"code":"J","sensor":"Hareket sırasında açık emniyet kemeri","priority":4,"class":"Yaralanma riski","action":"Uyarı kaydı"},
+  {"id":11,"code":"K","sensor":"Elektrikli cam sıkışma algılayıcısı","priority":3,"class":"Yaralanma riski","action":"Cam ters yön isteği"},
+  {"id":12,"code":"L","sensor":"Soğutma sıvısı seviyesi düşük","priority":3,"class":"İşletim","action":"Bakım uyarısı"},
+  {"id":13,"code":"M","sensor":"Şarj soketi kilidi uyuşmazlığı","priority":2,"class":"İşletim","action":"Uyarı kaydı"},
+  {"id":14,"code":"N","sensor":"Batarya doluluk seviyesi düşük","priority":2,"class":"İşletim","action":"Enerji uyarısı"},
+  {"id":15,"code":"O","sensor":"Düşük hız park mesafesi uyarısı","priority":1,"class":"İşletim","action":"Bilgilendirme"},
+  {"id":16,"code":"P","sensor":"Cam yıkama sıvısı düşük","priority":1,"class":"Önemsiz","action":"Bilgilendirme"},
+  {"id":17,"code":"Q","sensor":"Kabin sıcaklık isteği","priority":1,"class":"Önemsiz","action":"Konfor kaydı"},
+  {"id":18,"code":"R","sensor":"Multimedya dokunma olayı","priority":1,"class":"Önemsiz","action":"Konfor kaydı"}
+]

@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.jou
+*.wdb
+vivado*.log
+.Xil/
+/vivado_hw3*/
+/results/
+/obj_dir/

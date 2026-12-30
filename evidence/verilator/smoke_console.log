@@ -1,0 +1,8 @@
+HW3: 18 logical sources / 16 physical IRQs; 100MHz, 9600 baud, native UART
+CHECK: batch=1 total_events=3
+PASS: HW3_INTERRUPTS_SMOKE
+Events=3, batches=1, UART bytes=3, max ISR body=162 cycles, late critical ack=0 cycles
+- /private/tmp/hw3_run/RTL_files/sim_1/tb_hw3_interrupts.sv:207: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 5ms; walltime 0.305 s; speed 15.619 ms/s
+- Verilator: cpu 0.304 s on 1 threads; allocated 2 MB

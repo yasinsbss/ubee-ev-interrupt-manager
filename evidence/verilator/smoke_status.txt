@@ -1,0 +1,2 @@
+PASS
+events=3 batches=1 uart_bytes=3 max_isr_body_cycles=162 late_critical_ack_cycles=0

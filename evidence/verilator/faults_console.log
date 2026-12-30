@@ -1,0 +1,5 @@
+PASS: HW3_QUEUE_OVERLOAD_DETECTED events=600 ack=600 error=1 stop=1
+- /private/tmp/hw3_run/RTL_files/sim_1/tb_hw3_faults.sv:54: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 3ms; walltime 0.159 s; speed 19.159 ms/s
+- Verilator: cpu 0.158 s on 1 threads; allocated 2 MB

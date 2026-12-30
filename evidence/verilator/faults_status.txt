@@ -1,0 +1,2 @@
+PASS
+events=600 ack=600 expected_firmware_error=1 stop=1

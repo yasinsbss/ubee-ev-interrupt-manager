@@ -1,0 +1,4 @@
+sequence,logical_id,uart_code,service_mcycle,ack_latency_cycles
+0,2,B,591,157
+1,11,K,794,360
+2,18,R,1028,594

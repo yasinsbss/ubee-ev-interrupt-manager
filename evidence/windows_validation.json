@@ -1,0 +1,30 @@
+{
+  "origin": "User-provided Windows/Vivado full test output",
+  "status": "PASS",
+  "events": 197,
+  "batches": 37,
+  "uart_bytes": 197,
+  "logical_sources": 18,
+  "all_csv_fields_match_verilator": true,
+  "late_critical_ack_cycles": 226,
+  "max_isr_body_cycles": 159,
+  "warning_messages": "Not provided; individual warnings were not reviewed.",
+  "received_files": [
+    {
+      "received_name": "full_status-2.txt",
+      "saved_as": "evidence/full_status.txt",
+      "sha256": "80100b3dce720a800a6f4df59d62afe1813e4a2bf7ff5acb50d004dde2a62dd9"
+    },
+    {
+      "received_name": "full_events.csv",
+      "saved_as": "evidence/full_events.csv",
+      "sha256": "dce1eea6c2c02d91258b223e5a61329568549cf1d9670935e1ea9679dce90397"
+    },
+    {
+      "received_name": "Ekran görüntüsü 2026-11-24 132001.png",
+      "saved_as": "evidence/windows_full_pass.png",
+      "sha256": "c61fb0e89cec57a1c86bd521d087a29d03908e9456e35036960335cccbabb9dc"
+    }
+  ],
+  "screenshot_visible_result": "HW3_RESULT full: PASS; events=197 batches=37 uart_bytes=197 max_isr_body_cycles=159 late_critical_ack_cycles=226"
+}
